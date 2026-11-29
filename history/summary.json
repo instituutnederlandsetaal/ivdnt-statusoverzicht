@@ -170,17 +170,17 @@
     "url": "https://clarin-be.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/clarin-be.ivdnt.org.ico",
     "slug": "clarin-be-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.49%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.12%",
-    "time": 1475,
-    "timeDay": 11961,
-    "timeWeek": 2756,
-    "timeMonth": 1466,
-    "timeYear": 1488,
+    "time": 1477,
+    "timeDay": 8706,
+    "timeWeek": 2710,
+    "timeMonth": 1482,
+    "timeYear": 1490,
     "dailyMinutesDown": {
       "2026-01-31": 33,
       "2026-02-11": 25,
@@ -201,7 +201,7 @@
       "2026-10-05": 1,
       "2026-10-04": 202,
       "2026-10-15": 118,
-      "2026-11-29": 1
+      "2026-11-29": 5
     }
   },
   {
