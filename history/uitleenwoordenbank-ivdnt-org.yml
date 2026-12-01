@@ -1,7 +1,7 @@
 url: https://uitleenwoordenbank.ivdnt.org
-status: up
-code: 200
-responseTime: 590
-lastUpdated: 2026-11-30T23:07:09.127Z
+status: down
+code: 502
+responseTime: 301
+lastUpdated: 2026-12-01T04:36:21.121Z
 startTime: 2021-05-28T10:46:32.000Z
 generator: Upptime <https://github.com/upptime/upptime>
