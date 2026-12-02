@@ -1,7 +1,7 @@
 url: https://clarin-be.ivdnt.org
-status: down
-code: 502
-responseTime: 2273
-lastUpdated: 2026-12-02T22:01:40.177Z
+status: up
+code: 200
+responseTime: 3307
+lastUpdated: 2026-12-02T22:15:57.270Z
 startTime: 2025-02-07T10:58:34.859Z
 generator: Upptime <https://github.com/upptime/upptime>
