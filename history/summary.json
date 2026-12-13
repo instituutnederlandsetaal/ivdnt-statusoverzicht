@@ -821,17 +821,17 @@
     "url": "https://gtb.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/gtb.ivdnt.org.ico",
     "slug": "gtb-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "98.91%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.44%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.18%",
-    "time": 1109,
-    "timeDay": 540,
-    "timeWeek": 584,
-    "timeMonth": 621,
-    "timeYear": 1219,
+    "time": 1108,
+    "timeDay": 601,
+    "timeWeek": 604,
+    "timeMonth": 627,
+    "timeYear": 1218,
     "dailyMinutesDown": {
       "2026-01-31": 26,
       "2026-02-01": 33,
@@ -847,7 +847,7 @@
       "2026-07-19": 23,
       "2026-10-19": 24,
       "2026-11-11": 46,
-      "2026-12-13": 3
+      "2026-12-13": 8
     }
   },
   {
@@ -1891,16 +1891,16 @@
     "url": "https://uitleenwoordenbank.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/uitleenwoordenbank.ivdnt.org.ico",
     "slug": "uitleenwoordenbank-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "97.60%",
-    "uptimeWeek": "97.86%",
-    "uptimeMonth": "97.89%",
+    "uptimeDay": "97.31%",
+    "uptimeWeek": "97.82%",
+    "uptimeMonth": "97.88%",
     "uptimeYear": "99.25%",
     "time": 596,
-    "timeDay": 3136,
-    "timeWeek": 1082,
-    "timeMonth": 659,
+    "timeDay": 2674,
+    "timeWeek": 1070,
+    "timeMonth": 661,
     "timeYear": 587,
     "dailyMinutesDown": {
       "2026-08-19": 28,
@@ -2000,7 +2000,7 @@
       "2026-12-09": 39,
       "2026-12-10": 40,
       "2026-12-11": 36,
-      "2026-12-13": 34
+      "2026-12-13": 39
     }
   },
   {
@@ -2008,16 +2008,16 @@
     "url": "https://vertaalwoordenschat.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/vertaalwoordenschat.ivdnt.org.ico",
     "slug": "vertaalwoordenschat-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.09%",
-    "uptimeDay": "99.78%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.49%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.25%",
-    "time": 956,
-    "timeDay": 428,
-    "timeWeek": 747,
-    "timeMonth": 950,
+    "time": 957,
+    "timeDay": 586,
+    "timeWeek": 765,
+    "timeMonth": 948,
     "timeYear": 1000,
     "dailyMinutesDown": {
       "2026-01-12": 16,
@@ -2029,7 +2029,7 @@
       "2026-06-18": 26,
       "2026-06-19": 58,
       "2026-10-27": 31,
-      "2026-12-13": 3
+      "2026-12-13": 7
     }
   },
   {
@@ -2087,17 +2087,17 @@
     "url": "https://woordpeiler.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/woordpeiler.ivdnt.org.ico",
     "slug": "woordpeiler-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.11%",
-    "uptimeDay": "99.79%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.50%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "98.43%",
-    "time": 627,
-    "timeDay": 251,
-    "timeWeek": 409,
-    "timeMonth": 474,
-    "timeYear": 584,
+    "time": 626,
+    "timeDay": 237,
+    "timeWeek": 386,
+    "timeMonth": 466,
+    "timeYear": 583,
     "dailyMinutesDown": {
       "2026-02-11": 25,
       "2026-03-04": 103,
@@ -2114,7 +2114,7 @@
       "2026-06-18": 25,
       "2026-06-19": 58,
       "2026-10-15": 98,
-      "2026-12-13": 3
+      "2026-12-13": 7
     }
   },
   {
@@ -2122,17 +2122,17 @@
     "url": "https://wow.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/wow.ivdnt.org.ico",
     "slug": "wow-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "98.90%",
-    "uptimeDay": "99.80%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.51%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "98.90%",
-    "time": 834,
-    "timeDay": 414,
-    "timeWeek": 761,
-    "timeMonth": 879,
-    "timeYear": 834,
+    "time": 835,
+    "timeDay": 686,
+    "timeWeek": 813,
+    "timeMonth": 889,
+    "timeYear": 835,
     "dailyMinutesDown": {
       "2026-05-08": 705,
       "2026-05-07": 1440,
@@ -2141,7 +2141,7 @@
       "2026-06-18": 25,
       "2026-06-19": 58,
       "2026-10-15": 97,
-      "2026-12-13": 3
+      "2026-12-13": 7
     }
   }
 ]
