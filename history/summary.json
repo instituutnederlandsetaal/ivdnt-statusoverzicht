@@ -1329,17 +1329,17 @@
     "url": "https://neerlandistiek.nl",
     "icon": "https://icons.duckduckgo.com/ip3/neerlandistiek.nl.ico",
     "slug": "neerlandistiek-nl",
-    "status": "down",
-    "uptime": "99.64%",
-    "uptimeDay": "99.81%",
-    "uptimeWeek": "99.97%",
-    "uptimeMonth": "99.96%",
+    "status": "up",
+    "uptime": "99.63%",
+    "uptimeDay": "99.29%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.94%",
     "uptimeYear": "98.83%",
     "time": 1340,
-    "timeDay": 1691,
-    "timeWeek": 1337,
-    "timeMonth": 1313,
-    "timeYear": 1324,
+    "timeDay": 1409,
+    "timeWeek": 1282,
+    "timeMonth": 1300,
+    "timeYear": 1323,
     "dailyMinutesDown": {
       "2026-05-15": 160,
       "2026-05-16": 371,
@@ -1358,7 +1358,7 @@
       "2026-10-04": 107,
       "2026-10-06": 18,
       "2026-12-01": 16,
-      "2026-12-19": 3
+      "2026-12-19": 10
     }
   },
   {
