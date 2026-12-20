@@ -2034,17 +2034,17 @@
     "url": "https://woordcombinaties.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/woordcombinaties.ivdnt.org.ico",
     "slug": "woordcombinaties-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.09%",
-    "uptimeDay": "99.77%",
-    "uptimeWeek": "99.97%",
+    "uptimeDay": "99.61%",
+    "uptimeWeek": "99.94%",
     "uptimeMonth": "99.99%",
     "uptimeYear": "99.38%",
     "time": 541,
-    "timeDay": 455,
-    "timeWeek": 514,
-    "timeMonth": 470,
-    "timeYear": 549,
+    "timeDay": 412,
+    "timeWeek": 493,
+    "timeMonth": 466,
+    "timeYear": 548,
     "dailyMinutesDown": {
       "2026-01-12": 15,
       "2026-05-08": 705,
@@ -2053,7 +2053,7 @@
       "2026-06-18": 26,
       "2026-06-19": 58,
       "2026-06-21": 27,
-      "2026-12-20": 3
+      "2026-12-20": 6
     }
   },
   {
