@@ -1,7 +1,7 @@
 url: https://portal.clarin.inl.nl/opensonar_frontend/opensonar
-status: down
-code: 502
-responseTime: 879
-lastUpdated: 2026-12-21T12:39:04.149Z
+status: up
+code: 200
+responseTime: 1967
+lastUpdated: 2026-12-21T12:44:55.832Z
 startTime: 2021-05-28T11:01:16.000Z
 generator: Upptime <https://github.com/upptime/upptime>
