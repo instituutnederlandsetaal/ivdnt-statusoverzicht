@@ -4,17 +4,17 @@
     "url": "https://ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/ivdnt.org.ico",
     "slug": "ivdnt-org",
-    "status": "up",
+    "status": "down",
     "uptime": "99.68%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.66%",
-    "time": 1375,
-    "timeDay": 1095,
-    "timeWeek": 1050,
-    "timeMonth": 1232,
-    "timeYear": 1386,
+    "time": 1379,
+    "timeDay": 2324,
+    "timeWeek": 1363,
+    "timeMonth": 1300,
+    "timeYear": 1391,
     "dailyMinutesDown": {
       "2026-01-19": 21,
       "2026-01-20": 15,
@@ -28,7 +28,8 @@
       "2026-06-18": 105,
       "2026-06-19": 196,
       "2026-06-20": 370,
-      "2026-06-21": 185
+      "2026-06-21": 185,
+      "2026-12-23": 2
     }
   },
   {
@@ -1237,16 +1238,16 @@
     "url": "https://mateo.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/mateo.ivdnt.org.ico",
     "slug": "mateo-ivdnt-org",
-    "status": "up",
+    "status": "down",
     "uptime": "97.67%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.83%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "99.95%",
     "uptimeYear": "99.24%",
-    "time": 540,
-    "timeDay": 484,
-    "timeWeek": 413,
-    "timeMonth": 531,
+    "time": 539,
+    "timeDay": 333,
+    "timeWeek": 390,
+    "timeMonth": 522,
     "timeYear": 553,
     "dailyMinutesDown": {
       "2026-01-31": 22,
@@ -1260,7 +1261,8 @@
       "2026-06-18": 28,
       "2026-06-19": 59,
       "2026-08-13": 39,
-      "2026-12-02": 20
+      "2026-12-02": 20,
+      "2026-12-23": 2
     }
   },
   {
