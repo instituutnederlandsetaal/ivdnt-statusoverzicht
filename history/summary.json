@@ -541,16 +541,16 @@
     "url": "https://etymologiebank.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/etymologiebank.ivdnt.org.ico",
     "slug": "etymologiebank-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "98.65%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.38%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "96.36%",
-    "time": 1382,
-    "timeDay": 2238,
-    "timeWeek": 1669,
-    "timeMonth": 1763,
+    "time": 1383,
+    "timeDay": 2002,
+    "timeWeek": 1654,
+    "timeMonth": 1756,
     "timeYear": 1420,
     "dailyMinutesDown": {
       "2026-01-31": 28,
@@ -582,7 +582,7 @@
       "2026-06-21": 613,
       "2026-06-22": 441,
       "2026-06-23": 323,
-      "2026-12-26": 2
+      "2026-12-26": 9
     }
   },
   {
