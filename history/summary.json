@@ -75,7 +75,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/brievenalsbuit.ivdnt.org.ico",
     "slug": "brievenalsbuit-ivdnt-org",
     "status": "up",
-    "uptime": "98.41%",
+    "uptime": "98.42%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -171,10 +171,10 @@
     "slug": "clarin-be-ivdnt-org",
     "status": "up",
     "uptime": "99.38%",
-    "uptimeDay": "37.24%",
-    "uptimeWeek": "89.22%",
-    "uptimeMonth": "97.04%",
-    "uptimeYear": "98.87%",
+    "uptimeDay": "34.70%",
+    "uptimeWeek": "88.86%",
+    "uptimeMonth": "96.96%",
+    "uptimeYear": "98.86%",
     "time": 1520,
     "timeDay": 637,
     "timeWeek": 3996,
@@ -203,7 +203,7 @@
       "2026-11-29": 208,
       "2026-12-24": 60,
       "2026-12-26": 123,
-      "2026-12-29": 265,
+      "2026-12-29": 302,
       "2026-12-28": 638
     }
   },
@@ -592,16 +592,16 @@
     "url": "https://ewnd.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/ewnd.ivdnt.org.ico",
     "slug": "ewnd-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "97.47%",
-    "uptimeWeek": "97.68%",
+    "uptimeDay": "97.45%",
+    "uptimeWeek": "97.70%",
     "uptimeMonth": "97.68%",
     "uptimeYear": "99.21%",
     "time": 492,
-    "timeDay": 351,
-    "timeWeek": 363,
-    "timeMonth": 374,
+    "timeDay": 355,
+    "timeWeek": 366,
+    "timeMonth": 376,
     "timeYear": 449,
     "dailyMinutesDown": {
       "2026-09-06": 47,
@@ -701,7 +701,7 @@
       "2026-12-25": 40,
       "2026-12-27": 39,
       "2026-12-28": 37,
-      "2026-12-29": 2
+      "2026-12-29": 37
     }
   },
   {
@@ -1020,16 +1020,16 @@
     "url": "https://kennisbank-begrijpelijketaal.nl",
     "icon": "https://icons.duckduckgo.com/ip3/kennisbank-begrijpelijketaal.nl.ico",
     "slug": "kennisbank-begrijpelijketaal-nl",
-    "status": "down",
+    "status": "up",
     "uptime": "99.45%",
-    "uptimeDay": "97.48%",
-    "uptimeWeek": "97.69%",
+    "uptimeDay": "97.45%",
+    "uptimeWeek": "97.71%",
     "uptimeMonth": "94.52%",
-    "uptimeYear": "98.97%",
+    "uptimeYear": "98.96%",
     "time": 604,
-    "timeDay": 524,
-    "timeWeek": 472,
-    "timeMonth": 527,
+    "timeDay": 552,
+    "timeWeek": 483,
+    "timeMonth": 534,
     "timeYear": 581,
     "dailyMinutesDown": {
       "2026-09-06": 29,
@@ -1129,7 +1129,7 @@
       "2026-12-25": 40,
       "2026-12-27": 38,
       "2026-12-28": 37,
-      "2026-12-29": 3
+      "2026-12-29": 37
     }
   },
   {
@@ -1916,17 +1916,17 @@
     "url": "https://uitleenwoordenbank.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/uitleenwoordenbank.ivdnt.org.ico",
     "slug": "uitleenwoordenbank-ivdnt-org",
-    "status": "down",
-    "uptime": "99.87%",
-    "uptimeDay": "97.48%",
-    "uptimeWeek": "97.70%",
+    "status": "up",
+    "uptime": "99.86%",
+    "uptimeDay": "97.45%",
+    "uptimeWeek": "97.72%",
     "uptimeMonth": "97.73%",
-    "uptimeYear": "99.25%",
+    "uptimeYear": "99.24%",
     "time": 593,
-    "timeDay": 506,
-    "timeWeek": 462,
-    "timeMonth": 646,
-    "timeYear": 575,
+    "timeDay": 585,
+    "timeWeek": 480,
+    "timeMonth": 651,
+    "timeYear": 576,
     "dailyMinutesDown": {
       "2026-09-04": 39,
       "2026-09-06": 29,
@@ -2026,7 +2026,7 @@
       "2026-12-25": 40,
       "2026-12-27": 38,
       "2026-12-28": 37,
-      "2026-12-29": 4
+      "2026-12-29": 37
     }
   },
   {
