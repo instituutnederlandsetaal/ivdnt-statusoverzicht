@@ -406,13 +406,13 @@
     "url": "https://dagenta.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/dagenta.ivdnt.org.ico",
     "slug": "dagenta-ivdnt-org",
-    "status": "up",
+    "status": "down",
     "uptime": "99.56%",
-    "uptimeDay": "97.17%",
-    "uptimeWeek": "95.53%",
-    "uptimeMonth": "98.86%",
+    "uptimeDay": "97.08%",
+    "uptimeWeek": "95.52%",
+    "uptimeMonth": "98.85%",
     "uptimeYear": "98.68%",
-    "time": 1771,
+    "time": 1772,
     "timeDay": 1219,
     "timeWeek": 1416,
     "timeMonth": 1417,
@@ -443,7 +443,7 @@
       "2026-12-26": 113,
       "2026-12-28": 177,
       "2026-12-30": 120,
-      "2026-12-31": 41
+      "2026-12-31": 42
     }
   },
   {
