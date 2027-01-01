@@ -408,10 +408,10 @@
     "slug": "dagenta-ivdnt-org",
     "status": "down",
     "uptime": "99.54%",
-    "uptimeDay": "69.93%",
-    "uptimeWeek": "91.64%",
-    "uptimeMonth": "97.96%",
-    "uptimeYear": "98.61%",
+    "uptimeDay": "67.80%",
+    "uptimeWeek": "91.34%",
+    "uptimeMonth": "97.89%",
+    "uptimeYear": "98.60%",
     "time": 1769,
     "timeDay": 1088,
     "timeWeek": 1386,
@@ -443,7 +443,8 @@
       "2026-12-26": 113,
       "2026-12-28": 177,
       "2026-12-30": 120,
-      "2026-12-31": 432
+      "2026-12-31": 462,
+      "2027-01-01": 1
     }
   },
   {
