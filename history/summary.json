@@ -169,17 +169,17 @@
     "url": "https://clarin-be.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/clarin-be.ivdnt.org.ico",
     "slug": "clarin-be-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.14%",
-    "uptimeDay": "42.84%",
-    "uptimeWeek": "65.08%",
-    "uptimeMonth": "91.83%",
-    "uptimeYear": "98.40%",
-    "time": 1515,
-    "timeDay": 669,
-    "timeWeek": 3634,
-    "timeMonth": 1763,
-    "timeYear": 1474,
+    "uptimeDay": "42.57%",
+    "uptimeWeek": "65.04%",
+    "uptimeMonth": "91.82%",
+    "uptimeYear": "98.39%",
+    "time": 1516,
+    "timeDay": 1098,
+    "timeWeek": 3494,
+    "timeMonth": 1767,
+    "timeYear": 1475,
     "dailyMinutesDown": {
       "2026-01-31": 33,
       "2026-02-11": 25,
@@ -206,7 +206,7 @@
       "2026-12-30": 496,
       "2026-12-29": 1440,
       "2026-12-28": 638,
-      "2027-01-01": 823
+      "2027-01-01": 827
     }
   },
   {
@@ -376,16 +376,16 @@
     "url": "https://couranten.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/couranten.ivdnt.org.ico",
     "slug": "couranten-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.18%",
-    "uptimeDay": "42.84%",
-    "uptimeWeek": "91.83%",
-    "uptimeMonth": "98.12%",
+    "uptimeDay": "42.59%",
+    "uptimeWeek": "91.80%",
+    "uptimeMonth": "98.11%",
     "uptimeYear": "99.04%",
     "time": 992,
-    "timeDay": 1606,
-    "timeWeek": 1041,
-    "timeMonth": 832,
+    "timeDay": 1450,
+    "timeWeek": 1052,
+    "timeMonth": 839,
     "timeYear": 984,
     "dailyMinutesDown": {
       "2026-01-31": 31,
@@ -400,7 +400,7 @@
       "2026-08-13": 40,
       "2026-09-09": 17,
       "2026-10-15": 118,
-      "2027-01-01": 823
+      "2027-01-01": 827
     }
   },
   {
@@ -408,16 +408,16 @@
     "url": "https://dagenta.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/dagenta.ivdnt.org.ico",
     "slug": "dagenta-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.47%",
-    "uptimeDay": "1.18%",
-    "uptimeWeek": "79.92%",
+    "uptimeDay": "1.29%",
+    "uptimeWeek": "79.89%",
     "uptimeMonth": "95.26%",
     "uptimeYear": "98.38%",
-    "time": 1769,
-    "timeDay": 1141,
-    "timeWeek": 1386,
-    "timeMonth": 1402,
+    "time": 1768,
+    "timeDay": 1335,
+    "timeWeek": 1424,
+    "timeMonth": 1413,
     "timeYear": 1714,
     "dailyMinutesDown": {
       "2026-01-02": 16,
@@ -446,7 +446,7 @@
       "2026-12-28": 177,
       "2026-12-30": 120,
       "2026-12-31": 462,
-      "2027-01-01": 1152
+      "2027-01-01": 1155
     }
   },
   {
@@ -598,16 +598,16 @@
     "url": "https://ewnd.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/ewnd.ivdnt.org.ico",
     "slug": "ewnd-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.83%",
-    "uptimeDay": "40.04%",
-    "uptimeWeek": "89.55%",
-    "uptimeMonth": "95.71%",
+    "uptimeDay": "39.81%",
+    "uptimeWeek": "89.52%",
+    "uptimeMonth": "95.70%",
     "uptimeYear": "99.06%",
     "time": 488,
-    "timeDay": 330,
-    "timeWeek": 356,
-    "timeMonth": 372,
+    "timeDay": 360,
+    "timeWeek": 361,
+    "timeMonth": 373,
     "timeYear": 442,
     "dailyMinutesDown": {
       "2026-09-09": 16,
@@ -707,7 +707,7 @@
       "2026-12-29": 37,
       "2026-12-30": 32,
       "2026-12-31": 44,
-      "2027-01-01": 863
+      "2027-01-01": 867
     }
   },
   {
@@ -715,17 +715,17 @@
     "url": "https://fineco.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/fineco.ivdnt.org.ico",
     "slug": "fineco-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "43.19%",
-    "uptimeWeek": "91.88%",
-    "uptimeMonth": "98.13%",
-    "uptimeYear": "99.06%",
-    "time": 763,
-    "timeDay": 1372,
-    "timeWeek": 671,
-    "timeMonth": 1495,
-    "timeYear": 734,
+    "uptimeDay": "42.95%",
+    "uptimeWeek": "91.85%",
+    "uptimeMonth": "98.12%",
+    "uptimeYear": "99.05%",
+    "time": 762,
+    "timeDay": 979,
+    "timeWeek": 618,
+    "timeMonth": 1460,
+    "timeYear": 733,
     "dailyMinutesDown": {
       "2026-01-31": 27,
       "2026-02-11": 25,
@@ -738,7 +738,7 @@
       "2026-06-19": 59,
       "2026-09-09": 16,
       "2026-10-15": 113,
-      "2027-01-01": 818
+      "2027-01-01": 821
     }
   },
   {
@@ -867,16 +867,16 @@
     "url": "https://hcd.ivdnt.org/blacklab-frontend/HCD/search",
     "icon": "https://icons.duckduckgo.com/ip3/hcd.ivdnt.org.ico",
     "slug": "hcd-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "99.42%",
-    "uptimeDay": "43.19%",
-    "uptimeWeek": "91.88%",
+    "uptimeDay": "42.97%",
+    "uptimeWeek": "91.85%",
     "uptimeMonth": "98.13%",
     "uptimeYear": "99.05%",
     "time": 731,
-    "timeDay": 1403,
-    "timeWeek": 705,
-    "timeMonth": 645,
+    "timeDay": 1116,
+    "timeWeek": 687,
+    "timeMonth": 642,
     "timeYear": 646,
     "dailyMinutesDown": {
       "2026-01-31": 25,
@@ -891,7 +891,7 @@
       "2026-09-03": 21,
       "2026-09-09": 16,
       "2026-10-15": 112,
-      "2027-01-01": 818
+      "2027-01-01": 821
     }
   },
   {
@@ -899,17 +899,17 @@
     "url": "https://icl2028leiden.nl",
     "icon": "https://icons.duckduckgo.com/ip3/icl2028leiden.nl.ico",
     "slug": "icl2028leiden-nl",
-    "status": "down",
-    "uptime": "99.01%",
-    "uptimeDay": "43.52%",
-    "uptimeWeek": "88.25%",
-    "uptimeMonth": "97.20%",
-    "uptimeYear": "99.01%",
-    "time": 2038,
-    "timeDay": 1948,
-    "timeWeek": 3221,
-    "timeMonth": 2413,
-    "timeYear": 2038,
+    "status": "up",
+    "uptime": "99.00%",
+    "uptimeDay": "43.31%",
+    "uptimeWeek": "88.22%",
+    "uptimeMonth": "97.19%",
+    "uptimeYear": "99.00%",
+    "time": 2032,
+    "timeDay": 1571,
+    "timeWeek": 3036,
+    "timeMonth": 2379,
+    "timeYear": 2032,
     "dailyMinutesDown": {
       "2026-09-09": 16,
       "2026-10-05": 1,
@@ -920,7 +920,7 @@
       "2026-12-26": 99,
       "2026-12-28": 167,
       "2026-12-30": 105,
-      "2027-01-01": 813
+      "2027-01-01": 816
     }
   },
   {
@@ -961,17 +961,17 @@
     "url": "https://jwsii.ivdnt.org",
     "icon": "https://icons.duckduckgo.com/ip3/jwsii.ivdnt.org.ico",
     "slug": "jwsii-ivdnt-org",
-    "status": "down",
+    "status": "up",
     "uptime": "96.99%",
-    "uptimeDay": "43.54%",
-    "uptimeWeek": "91.93%",
+    "uptimeDay": "43.33%",
+    "uptimeWeek": "91.90%",
     "uptimeMonth": "98.14%",
     "uptimeYear": "99.06%",
-    "time": 696,
-    "timeDay": 1337,
-    "timeWeek": 682,
-    "timeMonth": 751,
-    "timeYear": 654,
+    "time": 695,
+    "timeDay": 966,
+    "timeWeek": 631,
+    "timeMonth": 737,
+    "timeYear": 653,
     "dailyMinutesDown": {
       "2026-01-31": 24,
       "2026-02-11": 25,
@@ -984,7 +984,7 @@
       "2026-06-19": 60,
       "2026-09-09": 16,
       "2026-10-15": 107,
-      "2027-01-01": 813
+      "2027-01-01": 816
     }
   },
   {
